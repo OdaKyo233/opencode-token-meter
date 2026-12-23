@@ -1,0 +1,25 @@
+id = "token-meter"
+name = "Token Meter"
+version = "1.1.0"
+contract = "1.22"
+description = "Shows server-ledger lifetime token usage and cost for the session, plus a per-turn footer."
+entry = "init.js"
+
+# Automatic exchange-rate updates use Http.FetchAsync. Manual mode makes no network calls.
+capabilities = ["network"]
+
+[[stores]]
+name = "currency"
+scope = "global"
+
+[[stores]]
+name = "manualRate"
+scope = "global"
+
+[[stores]]
+name = "autoRate"
+scope = "global"
+
+[[stores]]
+name = "fxCache"
+scope = "global"
